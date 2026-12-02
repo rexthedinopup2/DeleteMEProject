@@ -10,4 +10,7 @@ public class Course {
         this.id = String.format()
         this.name = name;
     }
+    public String getId() {
+        return id;
+    }
 }
